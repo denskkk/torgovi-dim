@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="uk" data-lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Торговий дім “МИ”</title>
+    <meta
+      name="description"
+      content="Офіційний сайт Торгового дому “МИ” — платформа економічної взаємодії та підтримки підприємців."
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">Перейти до вмісту</a>
+
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="brand" href="./index.html" aria-label="Торговий дім “МИ”">
+          <img class="brand-logo" src="./assets/img/logo.JPG" alt="Логотип" onerror="this.style.display='none'" />
+          <span class="brand-text">Торговий дім “МИ”</span>
+        </a>
+
+        <div class="header-actions">
+          <div class="lang" role="group" aria-label="Language">
+            <button class="lang-btn" type="button" data-lang-btn="uk" aria-pressed="true">UA</button>
+            <span class="lang-sep" aria-hidden="true">|</span>
+            <button class="lang-btn" type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+          </div>
+
+          <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+            <span class="burger-line" aria-hidden="true"></span>
+            <span class="burger-line" aria-hidden="true"></span>
+            <span class="burger-line" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <div class="container nav-inner">
+          <a class="nav-link" href="./pages/about.html" data-i18n="nav.about">Про нас</a>
+          <a class="nav-link" href="./pages/events.html" data-i18n="nav.events">Події</a>
+          <a class="nav-link" href="./pages/contacts.html" data-i18n="nav.contacts">Контакти</a>
+          <a class="nav-cta" href="./pages/apply.html" data-i18n="nav.apply">Заявка на участь</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-label="Intro">
+        <div class="hero-media" aria-hidden="true">
+          <video
+            class="hero-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster="./assets/img/logo.JPG"
+          >
+            <source src="./assets/video/IMG_7264.MP4" type="video/mp4" />
+          </video>
+          <div class="hero-fallback"></div>
+        </div>
+
+        <div class="container hero-content">
+          <div class="hero-grid">
+            <div class="hero-card">
+
+              <h1 class="hero-title" data-i18n="hero.title">Торговий дім “МИ”</h1>
+
+              <div class="hero-text" data-i18n="hero.body">
+                <p>
+                  2 серпня 2025 року було зареєстровано Торговий дім “МИ” — один із ключових напрямів діяльності
+                  громадської організації «Громадське об’єднання УКРАЇНА — ЦЕ МИ».
+                </p>
+                <p>
+                  Це платформа економічної взаємодії та підтримки підприємців — від малого бізнесу до великих
+                  виробництв.
+                </p>
+                <ul>
+                  <li>Торговий дім “МИ” об’єднує агросектор, виробничі потужності та інвестиційні можливості.</li>
+                  <li>
+                    Сприяє створенню ефективного ринку збуту, розвитку внутрішньої кооперації та виходу українських
+                    товарів і послуг на міжнародні ринки.
+                  </li>
+                  <li>Працює на засадах довіри, прозорості та взаємовигідного партнерства.</li>
+                </ul>
+                <p>
+                  Ми формуємо середовище, де український бізнес має шанс не лише вижити — а й зростати. Разом будуємо
+                  сильну економіку!
+                </p>
+              </div>
+
+              <div class="hero-actions">
+                <a class="btn primary" href="./pages/apply.html" data-i18n="hero.cta">Заявка на участь</a>
+                <a class="btn" href="#news" data-i18n="hero.more">Останні новини</a>
+              </div>
+            </div>
+
+            <aside class="hero-side" aria-label="Video">
+              <div class="hero-side-card">
+                <div class="hero-side-head">
+                  <h2 class="hero-side-title" data-i18n="hero.videoTitle">Відео звернення</h2>
+                  <p class="hero-side-hint" data-i18n="hero.videoHint">
+                    Фон відтворюється без звуку. Натисніть Play тут, щоб увімкнути зі звуком.
+                  </p>
+                </div>
+
+                <div class="hero-player" role="group" aria-label="Video player">
+                  <video
+                    class="hero-player-video"
+                    controls
+                    preload="metadata"
+                    playsinline
+                    poster="./assets/img/logo.JPG"
+                  >
+                    <source src="./assets/video/IMG_7264.MP4" type="video/mp4" />
+                  </video>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section id="news" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title" data-i18n="news.title">Останні новини</h2>
+            <div class="carousel-controls" aria-label="News controls">
+              <button class="icon-btn" type="button" data-carousel-prev aria-label="Prev">
+                <span aria-hidden="true">←</span>
+              </button>
+              <button class="icon-btn" type="button" data-carousel-next aria-label="Next">
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="carousel" role="region" aria-label="Latest news">
+            <div class="carousel-track" data-carousel-track>
+              <article class="card">
+                <div class="card-meta">
+                  <span class="badge" data-i18n="news.badge">Новина</span>
+                  <span class="date">02.08.2025</span>
+                </div>
+                <h3 class="card-title" data-i18n="news.n1.title">Офіційно зареєстровано Торговий дім “МИ”</h3>
+                <p class="card-text" data-i18n="news.n1.excerpt">
+                  Запуск платформи економічної взаємодії та підтримки підприємців.
+                </p>
+                <a class="card-link" href="./news/official-registration.html" data-i18n="news.read">Читати →</a>
+              </article>
+
+              <article class="card">
+                <div class="card-meta">
+                  <span class="badge" data-i18n="news.badge">Новина</span>
+                  <span class="date">—</span>
+                </div>
+                <img class="card-media" src="./assets/img/55.jpg" alt="Фото з презентації" loading="lazy" />
+                <h3 class="card-title" data-i18n="news.n2.title">
+                  Презентація проєкту Торговий дім «МИ» — нові можливості для українського бізнесу
+                </h3>
+                <p class="card-text" data-i18n="news.n2.excerpt">
+                  Презентували проєкт та ключові можливості для підприємців.
+                </p>
+                <a class="card-link" href="./news/partners-network.html" data-i18n="news.read">Читати →</a>
+              </article>
+
+              <article class="card">
+                <div class="card-meta">
+                  <span class="badge" data-i18n="news.badge">Новина</span>
+                  <span class="date">—</span>
+                </div>
+                <img class="card-media" src="./assets/img/01.jpg" alt="Фото з події" loading="lazy" />
+                <h3 class="card-title" data-i18n="news.n3.title">
+                  Друге засідання Ради жінок-підприємиць у Київській ОДА
+                </h3>
+                <p class="card-text" data-i18n="news.n3.excerpt">
+                  Представили діяльність організації та проєкт Торговий дім «МИ».
+                </p>
+                <a class="card-link" href="./news/women-entrepreneurs-council-2.html" data-i18n="news.read">Читати →</a>
+              </article>
+
+              <article class="card">
+                <div class="card-meta">
+                  <span class="badge" data-i18n="news.badge">Новина</span>
+                  <span class="date">25.06</span>
+                </div>
+
+                <img
+                  class="card-media"
+                  src="./assets/img/11.jpg"
+                  alt="Фото з події"
+                  loading="lazy"
+                />
+
+                <h3 class="card-title" data-i18n="news.n4.title">
+                  Засідання Ради жінок-підприємиць при Голові КОДА
+                </h3>
+                <p class="card-text" data-i18n="news.n4.excerpt">
+                  Представили проєкт Торговий дім «МИ» та обговорили співпрацю.
+                </p>
+                <a class="card-link" href="./news/women-entrepreneurs-council.html" data-i18n="news.read">Читати →</a>
+              </article>
+
+              <article class="card">
+                <div class="card-meta">
+                  <span class="badge" data-i18n="news.badge">Новина</span>
+                  <span class="date">—</span>
+                </div>
+
+                <img class="card-media" src="./assets/img/logo.JPG" alt="Торговий дім “МИ”" loading="lazy" />
+
+                <h3 class="card-title" data-i18n="news.n5.title">Розвиток у дії!</h3>
+                <p class="card-text" data-i18n="news.n5.excerpt">
+                  Обговорили запити партнерів і міжнародну співпрацю.
+                </p>
+                <a class="card-link" href="./news/development-in-action.html" data-i18n="news.read">Читати →</a>
+              </article>
+
+              <article class="card">
+                <div class="card-meta">
+                  <span class="badge" data-i18n="news.badge">Новина</span>
+                  <span class="date">2026</span>
+                </div>
+
+                <img class="card-media" src="./assets/img/logo.JPG" alt="Торговий дім “МИ”" loading="lazy" />
+
+                <h3 class="card-title" data-i18n="news.n6.title">
+                  Засідання Українсько-Азербайджанської ділової ради
+                </h3>
+                <p class="card-text" data-i18n="news.n6.excerpt">
+                  Погодили спільний план дій на 2026 рік.
+                </p>
+                <a class="card-link" href="./news/ua-az-business-council.html" data-i18n="news.read">Читати →</a>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div class="container footer-row">
+          <p class="muted">© <span id="year"></span> Торговий дім “МИ”</p>
+          <div class="footer-links">
+            <a href="./pages/contacts.html" class="footer-link" data-i18n="footer.contacts">Контакти</a>
+            <a href="./pages/presentation.html" class="footer-link" data-i18n="footer.presentation">Презентація (PDF)</a>
+            <a
+              href="https://t.me/Business_Trading_House_WE"
+              class="footer-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="footer.telegramRequests"
+              >Telegram «Запити ТД»</a
+            >
+            <a
+              href="https://t.me/Trading_House_WE"
+              class="footer-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="footer.telegramInfo"
+              >Telegram Інфоканал</a
+            >
+            <a
+              href="https://www.instagram.com/tradehouse_we?igsh=bnByazJiN2V5bHpn"
+              class="footer-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="footer.instagram"
+              >Instagram</a
+            >
+            <a
+              href="https://www.facebook.com/share/1CFo1bWzRP/?mibextid=wwXIfr"
+              class="footer-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="footer.facebook"
+              >Facebook</a
+            >
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <script src="./js/app.js" defer></script>
+  </body>
+</html>
